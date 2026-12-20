@@ -5,12 +5,340 @@
     <link>https://aryandeshwal.github.io/author/aryan-deshwal/</link>
       <atom:link href="https://aryandeshwal.github.io/author/aryan-deshwal/index.xml" rel="self" type="application/rss+xml" />
     <description>Aryan Deshwal</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 07 Jul 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://aryandeshwal.github.io/images/icon_hu2bca26d411be61eec5325dfd373711ef_1948249_512x512_fill_lanczos_center_3.png</url>
       <title>Aryan Deshwal</title>
       <link>https://aryandeshwal.github.io/author/aryan-deshwal/</link>
     </image>
+    
+    <item>
+      <title>Aligning Language Models with Selective Prediction</title>
+      <link>https://aryandeshwal.github.io/publication/luo-2026-neurips/</link>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/luo-2026-neurips/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Adaptive Experimental Design to Accelerate Scientific Discovery and Engineering Design</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2026-ijcai-ecs/</link>
+      <pubDate>Sun, 05 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2026-ijcai-ecs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>AI-driven discovery of feasible 3D printing configurations for metal alloys</title>
+      <link>https://aryandeshwal.github.io/publication/fadhel-2026-aimag/</link>
+      <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/fadhel-2026-aimag/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Adaptive, Bayesian Experimental Design to Efficiently Determine the Critical Micelle Concentration of a Surfactant</title>
+      <link>https://aryandeshwal.github.io/publication/hammond-2026-langmuir/</link>
+      <pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/hammond-2026-langmuir/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Artificial Intelligence-Driven Approach to Accelerate Discovery of Directed Energy Deposition of GRCop-42</title>
+      <link>https://aryandeshwal.github.io/publication/fadhel-2026-nvpp/</link>
+      <pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/fadhel-2026-nvpp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Discovery of Feasible 3D Printing Configurations for Metal Alloys via AI-Driven Adaptive Experimental Design</title>
+      <link>https://aryandeshwal.github.io/publication/fadhel-2025-iaai/</link>
+      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/fadhel-2025-iaai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Nanoporous Materials Discovery via Search Bias-Guided Surrogate Modeling</title>
+      <link>https://aryandeshwal.github.io/publication/fadhel-2026-aisi/</link>
+      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/fadhel-2026-aisi/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>AI-enabled scientific revolution in the age of generative AI - second NSF workshop report</title>
+      <link>https://aryandeshwal.github.io/publication/karpatne-2025-npj/</link>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/karpatne-2025-npj/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian Exemplar Search for Efficiently Exploring the Accuracy-Calibration Pareto Frontier</title>
+      <link>https://aryandeshwal.github.io/publication/luo-2025-emnlp/</link>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/luo-2025-emnlp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>BO4Mob - Bayesian Optimization Benchmarks for High-Dimensional Urban Mobility Problem</title>
+      <link>https://aryandeshwal.github.io/publication/ryu-2025-neurips/</link>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/ryu-2025-neurips/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Online Optimization for Offline Safe Reinforcement Learning</title>
+      <link>https://aryandeshwal.github.io/publication/chemingui-2025-neurips/</link>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/chemingui-2025-neurips/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Constraint-Adaptive Policy Switching for Offline Safe Reinforcement Learning</title>
+      <link>https://aryandeshwal.github.io/publication/chemingui-2025-aaai/</link>
+      <pubDate>Sun, 05 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/chemingui-2025-aaai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sample-Efficient Bayesian Optimization with Transfer Learning for Heterogeneous Search Spaces</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2024-automl/</link>
+      <pubDate>Thu, 05 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2024-automl/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Machine Learning Enabled Design and Optimization for 3D‐Printing of High‐Fidelity Presurgical Organ Models</title>
+      <link>https://aryandeshwal.github.io/publication/alaleh-2024-amt/</link>
+      <pubDate>Wed, 04 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/alaleh-2024-amt/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Learning Surrogates for Offline Black-Box Optimization via Gradient Matching</title>
+      <link>https://aryandeshwal.github.io/publication/minh-2024-icml/</link>
+      <pubDate>Tue, 03 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/minh-2024-icml/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Streamflow Prediction with Uncertainty Quantification for Water Management</title>
+      <link>https://aryandeshwal.github.io/publication/amine-2024-ijcai/</link>
+      <pubDate>Mon, 02 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/amine-2024-ijcai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Offline Model-based Black-Box Optimization via Policy-guided Gradient Search</title>
+      <link>https://aryandeshwal.github.io/publication/yassine-2023-pgs/</link>
+      <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/yassine-2023-pgs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Multi-fidelity Bayesian Optimization of Covalent Organic Frameworks for Xenon/Krypton Separations</title>
+      <link>https://aryandeshwal.github.io/publication/nick-2023-dd/</link>
+      <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/nick-2023-dd/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian Optimization over High-Dimensional Combinatorial Spaces via Dictionary-based Embeddings</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2023-aistats/</link>
+      <pubDate>Mon, 01 May 2023 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2023-aistats/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Dynamic Power Management in Large Manycore Systems - A Learning-to-Search Framework</title>
+      <link>https://aryandeshwal.github.io/publication/gaurav-2023-todaes/</link>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/gaurav-2023-todaes/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian Optimization over Permutation Spaces</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2022-aaai/</link>
+      <pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2022-aaai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Combining Latent Space and Structured Kernels for Bayesian Optimization over Combinatorial Spaces</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2021-neurips/</link>
+      <pubDate>Mon, 01 Nov 2021 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2021-neurips/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian Optimization of Nanoporous Materials</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2021-mofs/</link>
+      <pubDate>Wed, 01 Sep 2021 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2021-mofs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Output Space Entropy Search Framework for Multi-Objective Bayesian Optimization</title>
+      <link>https://aryandeshwal.github.io/publication/belakaria-2021-journal/</link>
+      <pubDate>Sun, 01 Aug 2021 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/belakaria-2021-journal/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian Optimization over Hybrid Spaces</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2021-icml/</link>
+      <pubDate>Tue, 01 Jun 2021 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2021-icml/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>High-Throughput Training of Deep CNNs on ReRAM-based Heterogeneous Architectures via Optimized Normalization Layers</title>
+      <link>https://aryandeshwal.github.io/publication/joardar-2021-tcad/</link>
+      <pubDate>Sat, 01 May 2021 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/joardar-2021-tcad/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Learning Pareto-Frontier Resource Management Policies for Heterogeneous SoCs - An Information-Theoretic Approach</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2021-dac/</link>
+      <pubDate>Sat, 01 May 2021 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2021-dac/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mercer Features for Efficient Combinatorial Bayesian Optimization</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2021-aaai/</link>
+      <pubDate>Mon, 01 Feb 2021 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2021-aaai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Information-Theoretic Multi-Objective Bayesian Optimization with Continuous Approximations</title>
+      <link>https://aryandeshwal.github.io/publication/belakaria-2020-imoca/</link>
+      <pubDate>Sat, 01 Aug 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/belakaria-2020-imoca/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Max-value Entropy Search for Multi-Objective Bayesian Optimization with Constraints</title>
+      <link>https://aryandeshwal.github.io/publication/belakaria-2020-max/</link>
+      <pubDate>Sat, 01 Aug 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/belakaria-2020-max/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scalable Combinatorial Bayesian Optimization with Tractable Statistical models</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2020-scalable/</link>
+      <pubDate>Sat, 01 Aug 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2020-scalable/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Optimizing Discrete Spaces via Expensive Evaluations: A Learning to Search Framework</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2020-optimizing/</link>
+      <pubDate>Sat, 01 Feb 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2020-optimizing/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty-Aware Search Framework for Multi-Objective Bayesian Optimization</title>
+      <link>https://aryandeshwal.github.io/publication/belakaria-2020-uncertainty/</link>
+      <pubDate>Sat, 01 Feb 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/belakaria-2020-uncertainty/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Design and Optimization of Energy-Accuracy Tradeoff Networks for Mobile Platforms via Pretrained Deep Models</title>
+      <link>https://aryandeshwal.github.io/publication/jayakodi-2020-design/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/jayakodi-2020-design/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Design of Multi-Output Switched-Capacitor Voltage Regulator via Machine Learning</title>
+      <link>https://aryandeshwal.github.io/publication/zhou-2020-design/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/zhou-2020-design/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Multi-Fidelity Multi-Objective Bayesian Optimization, An Output Space Entropy Search Approach</title>
+      <link>https://aryandeshwal.github.io/publication/belakaria-2020-mf-osemo/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/belakaria-2020-mf-osemo/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Max-value Entropy Search for Multi-Objective Bayesian Optimization</title>
+      <link>https://aryandeshwal.github.io/publication/belakaria-2019-max/</link>
+      <pubDate>Sun, 01 Dec 2019 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/belakaria-2019-max/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>MOOS: A multi-objective design space exploration and optimization framework for NoC enabled manycore systems</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2019-moos/</link>
+      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2019-moos/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Learning and inference for structured prediction: a unifying perspective</title>
+      <link>https://aryandeshwal.github.io/publication/deshwal-2019-learning/</link>
+      <pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/deshwal-2019-learning/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Randomized greedy search for structured prediction: amortized inference and learning</title>
+      <link>https://aryandeshwal.github.io/publication/ma-2019-randomized/</link>
+      <pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/ma-2019-randomized/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Taming extreme heterogeneity via machine learning based design of autonomous manycore systems</title>
+      <link>https://aryandeshwal.github.io/publication/bogdan-2019-taming/</link>
+      <pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
+      <guid>https://aryandeshwal.github.io/publication/bogdan-2019-taming/</guid>
+      <description></description>
+    </item>
     
   </channel>
 </rss>
